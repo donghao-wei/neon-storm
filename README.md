@@ -1,4 +1,5 @@
 # 🎮 霓虹风暴 Neon Storm
+![游戏截图](screenshot.png)
 
 一款纯 HTML / JavaScript / WebGL2 开发的霓虹风格幸存者射击网页游戏。
 
